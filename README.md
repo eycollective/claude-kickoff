@@ -8,12 +8,15 @@ Claude Code로 새 프로젝트를 시작할 때 쓰는 개인 스킬입니다. 
 - 짧은 지침(`CLAUDE.md`)과 인계 기록 작성
 - 직접 검증
 - 프로젝트에 맞는 스킬·플러그인을 GitHub에서 찾아 점검한 뒤 필요한 것만 사용
+- 끝났다고 하기 전에 처음 적은 요구사항(스펙)과 실제 결과를 하나씩 대조
+- 화면이 있으면 서로 다른 시안 2~3개를 보여 주고 고르게 함
+- 프로젝트마다 "확인해 줘" 한마디로 핵심 동선을 다시 눌러 보는 검증 스킬을 만듦
 
 비개발자가 쓰는 것을 전제로 합니다. 그래서 모든 설명을 쉬운 한국어로 하고, 기술 결정은 Claude가 내립니다. push와 배포는 테스트·빌드를 통과하면 묻지 않고 진행하고(GitHub은 `eycollective` 계정), 결제·실제 사용자에게 보내는 메시지·운영 데이터 삭제처럼 되돌리기 어려운 일은 먼저 묻습니다.
 
 ## 설치와 업데이트
 
-필요한 것: Git, Claude Code 2.1.139 이상.
+필요한 것: Git, Claude Code 2.1.239 이상.
 
 아래 명령 하나로 설치와 업데이트를 모두 합니다. 스킬 폴더가 없으면 새로 설치하고, 있으면 최신 내용을 받습니다. 몇 번을 실행해도 안전합니다.
 
@@ -69,6 +72,11 @@ https://github.com/eycollective/claude-kickoff 를 ~/.claude/skills/kickoff 에 
 - `references/quality.md`: 품질·보안·배포 점검표. AI가 쓴 코드에서 자주 생기는 빈틈, 화면 확인 때 볼 것, 보안 점검, 배포를 멈추는 조건, 리뷰 지적의 등급을 담았습니다. affaan-m/ECC의 규칙 중 쓸 만한 것만 빌려 왔고 ECC 자체는 설치하지 않습니다.
 - `references/ego-browser.md`: 브라우저 설치 확인, 작업 공간, 로그인이 필요한 사이트 처리
 - `references/scout.md`: 프로젝트 설명을 보고 그 프로젝트에 맞는 스킬·플러그인을 GitHub에서 찾는 절차. 스타 수와 최근 관리 여부로 후보를 추리고, 실제로 도움이 되는지와 안전한지 점검한 뒤 프로젝트당 3개 이내로만 넣습니다. 조사는 뒤에서 진행되어 구현을 늦추지 않으며, 결과는 `docs/tooling.md`에 남습니다.
+- `references/existing-project.md`: 이미 진행 중인 프로젝트에 적용할 때의 규칙(시작 전 기준선 기록, 기존 변경 보존)
+- `references/context-files.md`: `CLAUDE.md`의 필수 줄, 인계 기록(`.context.md`), 결정 기록(ADR) 형식
+- `references/goal-permissions.md`: 권한 설정 규칙과 `/goal`로 계속 진행시키는 방법
+- `references/handoff.md`: 프로젝트에 만드는 작업 종료 스킬(`/handoff`)의 내용
+- `references/verify.md`: 프로젝트에 만드는 "확인해 줘" 검증 스킬의 형식과 규칙
 - `references/hooks.md`: 훅을 만들 때의 규칙과 `/goal`을 쓸 수 없을 때의 지속 훅 설계
 
 ## 함께 쓰면 좋은 것 (선택)

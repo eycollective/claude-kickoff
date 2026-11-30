@@ -6,12 +6,18 @@ kickoff 스킬 4번에서 화면이 있는 프로젝트의 디자인을 시작�
 
 1. 제품의 분위기와 고객에 맞는 참고 디자인 1~2개를 awesome-design-md에서 고른다. 목록은 `gh api repos/VoltAgent/awesome-design-md/contents/design-md --jq '.[].name'`으로 보고, 고른 것은 `https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/<이름>/DESIGN.md`를 curl로 받아 읽기만 한다(PowerShell 5.1에서는 `curl.exe`).
 2. 업종별 색·글꼴·UX 점검표가 더 필요하면 ui-ux-pro-max를 설치하지 않는다. 저장소 밖 임시 폴더에 `git clone --depth 1 --branch v2.15.0 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill`로 받고, 정확히 `.claude/skills/ui-ux-pro-max/scripts/search.py` 하나만 `python <그 경로> "<업종·제품 키워드>" --design-system`으로 실행해 결과를 참고한다. 표준 라이브러리만 쓰고 네트워크를 쓰지 않는 스크립트다. 이름이 같은 `design/scripts/logo/search.py`, `design/scripts/cip/search.py` 등 다른 하위 스킬의 스크립트는 유료 API를 부르므로 실행하지 않는다.
-3. 이를 바탕으로 프로젝트 루트에 이 제품만의 `DESIGN.md`를 새로 쓴다. 참고 디자인을 복제하지 않는다.
+3. 시안을 보여 주고 고르게 한다. 비개발자는 취향을 말로 설명하기 어려우므로 눈으로 고르게 한다.
+   - 핵심 화면 하나를 분위기가 확실히 다른 시안 2~3개로 가볍게 만든다. 색·글꼴·배치가 함께 달라야 하며, 색만 바꾼 것은 다른 시안으로 치지 않는다. 시안마다 실제 문구를 쓰고 lorem 문구를 쓰지 않는다.
+   - 한 주소에서 바꿔 볼 수 있게 한다(예: `?v=a`, `?v=b`). ego-browser로 각 시안을 1440과 390 폭에서 캡처한다.
+   - 캡처 경로와 시안마다 한 줄 설명(어떤 느낌이고 누구에게 어울리는지)을 붙여 AskUserQuestion으로 한 번만 묻고, 추천안을 첫 선택지에 둔다. 0번 원칙대로 다른 제품 질문과 묶어 묻는다.
+   - 내가 답할 수 없는 상황(`/goal`로 자리를 비운 경우 등)이면 추천안으로 진행하고, TASKS에 `[!] 시안 선택: 추천안 ○으로 진행 중, 바꾸려면 말하면 된다`로 남긴다.
+   - 고른 뒤에는 나머지 시안 코드를 지운다. 이미 디자인이 정해진 기존 프로젝트, 화면이 핵심이 아닌 관리용 도구에서는 이 단계를 생략한다.
+4. 이를 바탕으로 프로젝트 루트에 이 제품만의 `DESIGN.md`를 새로 쓴다. 참고 디자인을 복제하지 않는다.
    - 형식은 Google DESIGN.md 형식이다. YAML 머리말에 `name`, `description`, `colors`, `typography`, `rounded`, `spacing`, `components`를 두고, 본문에 개요, 색, 글자, 배치, 컴포넌트, 해야 할 것·하지 말 것, 반응형을 적는다. 1만 자 안팎으로 줄인다.
    - 브랜드 고유 색과 사용권이 없는 전용 글꼴은 쓰지 않는다. 한글 글꼴은 Pretendard나 Noto Sans KR 같은 무료 글꼴을 쓴다.
    - 한국어 기준: 본문 줄 간격 1.5~1.7, 자간은 0에 가깝게, `word-break: keep-all`, 제목도 한글이 깨지지 않는 크기와 줄 간격.
    - 가능하면 `npx @google/design.md lint DESIGN.md`로 형식을 검사한다.
-4. CLAUDE.md에는 `@DESIGN.md`로 불러오지 말고 `화면 작업 전에 DESIGN.md를 읽고, 색·글꼴·간격은 그 값만 쓴다.` 한 줄만 넣는다.
+5. CLAUDE.md에는 `@DESIGN.md`로 불러오지 말고 `화면 작업 전에 DESIGN.md를 읽고, 색·글꼴·간격은 그 값만 쓴다.` 한 줄만 넣는다.
 
 ## 2. 만들 때: 디자인 스킬은 하나만 주도한다
 
