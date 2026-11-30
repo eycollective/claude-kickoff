@@ -7,6 +7,7 @@ Claude Code로 새 프로젝트를 시작할 때 쓰는 개인 스킬입니다. 
 - 작업 목록(`TASKS.md`) 작성
 - 짧은 지침(`CLAUDE.md`)과 인계 기록 작성
 - 직접 검증
+- 프로젝트에 맞는 스킬·플러그인을 GitHub에서 찾아 점검한 뒤 필요한 것만 사용
 
 비개발자가 쓰는 것을 전제로 합니다. 그래서 모든 설명을 쉬운 한국어로 하고, 기술 결정은 Claude가 내립니다. push와 배포는 테스트·빌드를 통과하면 묻지 않고 진행하고(GitHub은 `eycollective` 계정), 결제·실제 사용자에게 보내는 메시지·운영 데이터 삭제처럼 되돌리기 어려운 일은 먼저 묻습니다.
 
@@ -67,6 +68,7 @@ https://github.com/eycollective/claude-kickoff 를 ~/.claude/skills/kickoff 에 
 - `references/design.md`: 화면 디자인 규칙. awesome-design-md를 참고해 프로젝트 전용 `DESIGN.md`를 만들고(한글 글꼴·줄바꿈 포함), ui-ux-pro-max의 업종별 데이터는 설치 없이 참고하며, impeccable은 화면이 핵심인 프로젝트에만 안전 설정으로 씁니다. taste-skill의 규칙도 일부 빌려 왔습니다.
 - `references/quality.md`: 품질·보안·배포 점검표. AI가 쓴 코드에서 자주 생기는 빈틈, 화면 확인 때 볼 것, 보안 점검, 배포를 멈추는 조건, 리뷰 지적의 등급을 담았습니다. affaan-m/ECC의 규칙 중 쓸 만한 것만 빌려 왔고 ECC 자체는 설치하지 않습니다.
 - `references/ego-browser.md`: 브라우저 설치 확인, 작업 공간, 로그인이 필요한 사이트 처리
+- `references/scout.md`: 프로젝트 설명을 보고 그 프로젝트에 맞는 스킬·플러그인을 GitHub에서 찾는 절차. 스타 수와 최근 관리 여부로 후보를 추리고, 실제로 도움이 되는지와 안전한지 점검한 뒤 프로젝트당 3개 이내로만 넣습니다. 조사는 뒤에서 진행되어 구현을 늦추지 않으며, 결과는 `docs/tooling.md`에 남습니다.
 - `references/hooks.md`: 훅을 만들 때의 규칙과 `/goal`을 쓸 수 없을 때의 지속 훅 설계
 
 ## 함께 쓰면 좋은 것 (선택)
