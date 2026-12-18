@@ -66,7 +66,10 @@ https://github.com/eycollective/claude-kickoff 를 ~/.claude/skills/kickoff 에 
 
 ## 들어 있는 파일
 
-- `SKILL.md`: 본문
+- `SKILL.md`: 본문. 핵심 규칙과 어떤 일에 어떤 참조 파일을 읽을지만 담는다(대화가 정리되면 앞부분만 다시 붙으므로 20,000바이트 아래로 짧게 유지한다)
+- `references/environment.md`: 시작할 때 환경과 기존 작업을 확인하는 규칙
+- `references/tasks.md`: 제품 스펙과 작업 원장(`TASKS.md`)의 형식과 규칙
+- `references/build.md`: 최소 기반 만들기, 구현·병렬 작업·검증·커밋 규칙, 보고 형식
 - `references/plugins.md`: 플러그인을 고를 때 읽는 표와 조건
 - `references/design.md`: 화면 디자인 규칙. awesome-design-md를 참고해 프로젝트 전용 `DESIGN.md`를 만들고(한글 글꼴·줄바꿈 포함), ui-ux-pro-max의 업종별 데이터는 설치 없이 참고하며, impeccable은 화면이 핵심인 프로젝트에만 안전 설정으로 씁니다. taste-skill의 규칙도 일부 빌려 왔습니다.
 - `references/quality.md`: 품질·보안·배포 점검표. AI가 쓴 코드에서 자주 생기는 빈틈, 화면 확인 때 볼 것, 보안 점검, 배포를 멈추는 조건, 리뷰 지적의 등급을 담았습니다. affaan-m/ECC의 규칙 중 쓸 만한 것만 빌려 왔고 ECC 자체는 설치하지 않습니다.
