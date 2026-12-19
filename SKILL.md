@@ -21,6 +21,7 @@ disable-model-invocation: true
 |---|---|
 | 환경 확인 (1번) | `references/environment.md` |
 | 기존 프로젝트 (1A번) | `references/existing-project.md` |
+| kickoff 자체 점검 (1B번) | `references/self-update.md` |
 | 브라우저 (2번) | `references/ego-browser.md` |
 | 스펙·TASKS (3번) | `references/tasks.md` |
 | 최소 기반·구현·검증·커밋·보고 (4·7·10번) | `references/build.md`, `references/quality.md` |
@@ -56,6 +57,10 @@ disable-model-invocation: true
 ## 1A. 이미 진행 중인 프로젝트라면
 
 폴더에 소스 코드나 커밋 기록이 있으면 기존 프로젝트다(애매하면 기존 프로젝트로 보고 그 판단을 보고에 적는다). `references/existing-project.md`를 읽고 따르며, 그 내용이 3·4·5번보다 우선한다. 핵심: 고치기 전에 검사를 돌려 `시작 전 기준선`을 적는다. 커밋하지 않은 변경과 다른 브랜치는 건드리지 않는다. 기존 문서·설정은 보존하고 빠진 것만 더한다. 생성기 실행과 요청하지 않은 구조 변경은 하지 않는다.
+
+## 1B. kickoff 자체를 최신으로 유지한다
+
+kickoff를 실행할 때마다 `references/self-update.md`를 읽고 따른다. 이 스킬 폴더의 최신본을 받고, 마지막 점검에서 7일이 지났으면 백그라운드로 새 정보를 조사해 첫 보고에 `kickoff 점검` 수정안을 붙인다. 조사와 수정안 작성까지는 자동이고, 이 스킬의 파일은 내가 "반영해"라고 한 뒤에만 고친다(점검 날짜 기록은 예외). 점검 때문에 프로젝트를 늦추거나 질문을 띄우지 않는다.
 
 ## 2. 브라우저는 ego lite로 통일한다
 
@@ -122,4 +127,4 @@ disable-model-invocation: true
 
 ## 10. 보고하고 계속 구현한다
 
-최소 기반이 끝나면(기존 프로젝트는 기준선 확인과 TASKS 작성 뒤) `references/build.md`의 `최소 기반 보고` 형식으로 쉬운 한국어로 보고한다: 지금 되는 것과 안 되는 것, 대신 내린 결정, 쓴 도구, 검증 표, 사람이 할 일. 보고 뒤에는 멈추지 말고 다음 TASKS 항목을 바로 구현한다. 끝낼 때는 이유와 재개 조건을 남긴다.
+최소 기반이 끝나면(기존 프로젝트는 기준선 확인과 TASKS 작성 뒤) `references/build.md`의 `최소 기반 보고` 형식으로 쉬운 한국어로 보고한다: 지금 되는 것과 안 되는 것, 대신 내린 결정, 쓴 도구, 검증 표, 사람이 할 일, kickoff 점검 결과. 보고 뒤에는 멈추지 말고 다음 TASKS 항목을 바로 구현한다. 끝낼 때는 이유와 재개 조건을 남긴다.

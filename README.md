@@ -68,6 +68,8 @@ https://github.com/eycollective/claude-kickoff 를 ~/.claude/skills/kickoff 에 
 
 - `SKILL.md`: 본문. 핵심 규칙과 어떤 일에 어떤 참조 파일을 읽을지만 담는다(대화가 정리되면 앞부분만 다시 붙으므로 20,000바이트 아래로 짧게 유지한다)
 - `references/environment.md`: 시작할 때 환경과 기존 작업을 확인하는 규칙
+- `references/self-update.md`: kickoff를 실행할 때마다 최신본을 받고, 7일마다 새 정보를 조사해 수정안을 내놓는 절차(반영은 승인 뒤)
+- `references/review-log.md`: 마지막 점검 날짜, 대기 중인 수정안, 반영·기각 기록
 - `references/tasks.md`: 제품 스펙과 작업 원장(`TASKS.md`)의 형식과 규칙
 - `references/build.md`: 최소 기반 만들기, 구현·병렬 작업·검증·커밋 규칙, 보고 형식
 - `references/plugins.md`: 플러그인을 고를 때 읽는 표와 조건
