@@ -66,7 +66,8 @@ https://github.com/eycollective/claude-kickoff 를 ~/.claude/skills/kickoff 에 
 
 ## 들어 있는 파일
 
-- `SKILL.md`: 본문. 핵심 규칙과 어떤 일에 어떤 참조 파일을 읽을지만 담는다(대화가 정리되면 앞부분만 다시 붙으므로 20,000바이트 아래로 짧게 유지한다)
+- `SKILL.md`: 본문. 핵심 규칙과 어떤 일에 어떤 참조 파일을 읽을지만 담는다(대화가 정리되면 앞의 5,000토큰만 다시 붙으므로 10,000바이트 안팎으로 유지한다. 2026-12-19 측정 4,592토큰)
+- `references/working-agreement.md`: 대화 방식, 질문 기준, 허용·승인 범위, 위임 범위의 세부 문장
 - `references/environment.md`: 시작할 때 환경과 기존 작업을 확인하는 규칙
 - `references/self-update.md`: kickoff를 실행할 때마다 최신본을 받고, 7일마다 새 정보를 조사해 수정안을 내놓는 절차(반영은 승인 뒤)
 - `references/review-log.md`: 마지막 점검 날짜, 대기 중인 수정안, 반영·기각 기록
